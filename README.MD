@@ -1,8 +1,12 @@
 # Gesture Detection using VL53L0X
 
-<iframe src="https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7428888243468660736?compact=1" height="399" width="504" frameborder="0" allowfullscreen="" title="Embedded post"></iframe>
 
-just a small weekend project.
+
+[![alt text](images/image.png)](https://www.linkedin.com/posts/akashbauri_just-a-small-weekend-project-i-had-two-activity-7428888244454322177-S8OV)
+
+LinkedIn Post: https://www.linkedin.com/posts/akashbauri_just-a-small-weekend-project-i-had-two-activity-7428888244454322177-S8OV
+
+Just a small weekend project.
 
 I had two VL53L0X sensors lying around, so I soldered (yess, soldered! I don't really like messy jumper cables) them to an Arduino Nano and hooked it up to my laptop. Opened the serial monitor plotter to look for patterns to detect hand waving. The idea was: the sensor on the side where the hand comes from should detect first, then the other one.
 
